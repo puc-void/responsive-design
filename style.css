@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+
+nav a{
+    text-decoration: none;
+    color: black;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav div{
+    display: flex;
+    gap: 4rem;
+    background-color: aqua;
+    padding: 1em;
+    border:none;
+    border-radius: 10em;
+    margin-top: 1em;
+    margin-left:1em;
+}
+nav span{
+    background-color: bisque;
+    margin-right: 1em;
+    margin-top: 1em;
+    padding: 1em;
+    border-radius: 10em;
+}
+nav span:hover{
+    background-color: aqua;
+    margin-right: 1em;
+    margin-top: 1em;
+    padding: 1em;
+    border-radius: 10em;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    justify-content: center;
+    align-items: center;
+    /* font-family: 'Inter Sans'; */
+
+}
+
+.login-form input{
+    margin: 1em;
+    height:auto;
+    width: 50%;
+    border:transparent;
+    background-color:aliceblue;
+    padding:1em;
+    border-radius: 10em;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.login-form input:hover{
+    /* margin: 1em; */
+   margin: 1em;
+    height:auto;
+    width: 50%;
+    border:transparent;
+    background-color:cyan;
+    padding:1em;
+    border-radius: 10em;
+    
+}
+.login-container .login-form h3{
+    color: blue;
+
+}
+
+.login-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto ;
+    margin-top:10vh;
+}
